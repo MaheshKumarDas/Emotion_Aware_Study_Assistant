@@ -1,0 +1,9 @@
+streamlit
+textblob
+vaderSentiment
+nltk
+transformers
+torch
+pandas
+numpy
+scikit-learn
